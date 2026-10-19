@@ -132,6 +132,7 @@
     }
     var compact = list.hasAttribute('data-compact');
     list.innerHTML = items.map(function (it) { return renderItem(it, lang, compact); }).join('');
+    if (window.__jabreak) window.__jabreak(list);
   });
 
   var archive = root.querySelector('[data-news-archive]');
@@ -156,6 +157,7 @@
         return '<section class="news-year-group"><h2 class="news-year">' + esc(y) + '</h2><ol class="news-list">' +
           byYear[y].map(function (it) { return renderItem(it, lang); }).join('') + '</ol></section>';
       }).join('');
+      if (window.__jabreak) window.__jabreak(archive);
     };
     if (filters) {
       var present = [];
