@@ -18,7 +18,7 @@
    ===================================================================== */
 
 /* サイトの最終更新日（フッターに表示されます）。お知らせなどを更新したら、この日付も書き換えてください。 */
-window.SITE_UPDATED = "2026-10-03";
+window.SITE_UPDATED = "2026-11-01";
 
 window.SITE_NEWS = [
   {
@@ -43,7 +43,7 @@ window.SITE_NEWS = [
     link: { url: "https://pub.confit.atlas.jp/ja/event/pharm146", label: "日本薬学会第146年会" }
   },
   {
-    date: "2026",
+    date: "2026-06-25",
     category: "publication",
     ja: { title: "錐体視物質の分光チューニングとレチナール交換に関する共同研究論文が Science に掲載されました。" },
     en: { title: "A collaborative study on spectral tuning and retinal exchange in cone visual pigments was published in Science." },

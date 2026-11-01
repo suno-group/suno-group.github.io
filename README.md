@@ -84,3 +84,21 @@ Serve the folder with any simple local web server, e.g. `python3 -m http.server`
 
 ## GitHub Pages
 Upload the contents of this folder to the root of a GitHub repository and enable Pages from the repository settings. The `.nojekyll` file tells GitHub to serve the files as-is.
+
+
+## v33 — content accuracy (2026-11-01)
+- Japanese/English Home introductions shortened; overly confident claims about reduced side effects removed.
+- Corrected the mistaken in-house DEL screening claims: comparative DEL screening is carried out with external partners; target-protein production and downstream structural/functional assessment are core in-house roles.
+- The English tagline now refers to modulating **receptor function**, not controlling a scientific principle.
+- EP4 antibody results (already published) are distinguished from the **planned** comparative-DEL / small-molecule follow-up.
+- Science coauthored paper news date corrected to 2026-06-25 (verified via DOI/PubMed).
+- Updated footer/news date and sitemap lastmod to 2026-11-01.
+
+### Publish via GitHub Pages
+Copy **the contents of this folder** (not its enclosing ZIP/folder) into the repository root, then commit the changes. Uploading does not happen automatically.
+
+
+## v35 — academic research website (2026-11-01)
+- Profile and Contact pages focus on academic research, industry collaboration, and student/fellow inquiries.
+- Removed an unused optional external-link script and associated CSS.
+- This package only contains the laboratory website; creating it does not publish changes to GitHub Pages.
