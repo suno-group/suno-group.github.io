@@ -59,8 +59,8 @@ window.SITE_NEWS = [
   {
     date: "2026",
     category: "talk",
-    ja: { title: "Gordon Research Conference「Ligand Binding and Molecular Gating」で Selected Short Talk に選出されました。" },
-    en: { title: "Selected for a short talk at the Gordon Research Conference on Ligand Binding and Molecular Gating." }
+    ja: { title: "Gordon Research Conference「Ligand Recognition and Molecular Gating」で Selected Short Talk に選出されました。" },
+    en: { title: "Selected for a short talk at the Gordon Research Conference on Ligand Recognition and Molecular Gating." }
   },
   {
     date: "2025",
