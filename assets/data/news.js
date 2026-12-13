@@ -18,9 +18,16 @@
    ===================================================================== */
 
 /* サイトの最終更新日（フッターに表示されます）。お知らせなどを更新したら、この日付も書き換えてください。 */
-window.SITE_UPDATED = "2026-11-01";
+window.SITE_UPDATED = "2026-12-13";
 
 window.SITE_NEWS = [
+  {
+    date: "2026-12-01",
+    category: "talk",
+    ja: {"title":"BMB2026にてクライオ電顕ネットワーク・ユーザーグループミーティングを開催","body":"パシフィコ横浜で開催されたBMB2026合同大会において、寿野良二が「第9回 クライオ電顕ネットワーク・ユーザーグループミーティング」の共同オーガナイザーを務め、座長および発表を担当しました。国内のクライオ電顕施設の運用、最新の解析技術、研究基盤の今後の発展について議論を行いました。"},
+    en: {"title":"Cryo-EM Network User Group Meeting at BMB2026","body":"Ryoji Suno co-organized the 9th Cryo-EM Network User Group Meeting at BMB2026 in Yokohama, serving as a session chair and speaker. The forum brought together researchers to discuss cryo-EM facility operations, recent technological advances, and future directions for cryo-EM research infrastructure in Japan."},
+    link: {"url":"https://www.aeplan.co.jp/bmb2026/forum/index.html","label":"BMB2026 Forum"}
+  },
   {
     date: "2026-06",
     category: "talk",
