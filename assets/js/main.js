@@ -35,10 +35,11 @@
   var years = root.querySelectorAll('[data-current-year]');
   Array.prototype.forEach.call(years, function (node) { node.textContent = String(new Date().getFullYear()); });
 
-  // "Last updated" in the footer: window.SITE_UPDATED (assets/data/news.js) overrides the built-in date
+  // Keep the newer ISO date if the page and news.js come from different cached releases.
   if (typeof window.SITE_UPDATED === 'string' && /^\d{4}(-\d{2}){0,2}$/.test(window.SITE_UPDATED)) {
     var stamps = root.querySelectorAll('[data-site-updated]');
     Array.prototype.forEach.call(stamps, function (node) {
+      if ((node.getAttribute('datetime') || '') > window.SITE_UPDATED) return;
       node.setAttribute('datetime', window.SITE_UPDATED);
       node.textContent = window.SITE_UPDATED.split('-').join('.');
     });
